@@ -12,6 +12,10 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Ignore Prisma migrations and generated types
+    "migrations/**",
+    "src/prisma/contract.d.ts",
+    "prisma.config.ts",
   ]),
 ]);
 
